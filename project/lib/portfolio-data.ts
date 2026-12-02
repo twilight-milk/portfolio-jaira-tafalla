@@ -319,6 +319,6 @@ export const certificates: ReadonlyArray<Certificate> = [
       { label: 'Reading', value: '325 / 495' },
       { label: 'Total', value: '715' },
     ],
-    validUntil: 'March 28, 2029',
+    validUntil: 'March 28, 2028',
   },
 ]
